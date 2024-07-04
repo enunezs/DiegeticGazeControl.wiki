@@ -13,10 +13,3 @@ The project is workspace with three main components:
 - **Robot control**, which is robot-dependant. It is handled by the [`ros2_franka`](https://github.com/enunezs/ros2_franka_docker) or [`ros2_jaco_controller`](https://github.com/enunezs/ros2_jaco_controller).
 
 ![](https://github.com/enunezs/DiegeticGazeControl/blob/humble/doc/images/Nodes2.png)
-
-### Launch files
-
-- `eyes_to_joy.launch.py`: The main launch file, which launches all the previous nodes.
-- `webcam_to_joy.launch.py`: The launch file for the emulated mode, which uses a webcam instead of the glasses.
-
-[See scripts here](/src/diegetic_button_pkg/launch/)
