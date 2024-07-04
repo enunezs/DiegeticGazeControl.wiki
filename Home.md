@@ -5,6 +5,6 @@ This wiki is divided into the following sections:
 2. [How Does it Work ?](https://github.com/enunezs/DiegeticGazeControl/wiki/How-Does-It-Work)
 3. [What is it for ?](https://github.com/enunezs/DiegeticGazeControl/wiki/Why-%3F)
 4. [Installation](https://github.com/enunezs/DiegeticGazeControl/wiki/Installation)
-5. [Contributions]()
+5. [Making Contributions](https://github.com/enunezs/DiegeticGazeControl/wiki/Making-Contributions)
 
 
