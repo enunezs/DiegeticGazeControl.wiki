@@ -23,6 +23,8 @@ For some wearers, you may find a constant offset in their gaze estimates. To com
 
 [![Watch the video](https://img.youtube.com/vi/7weK8UPLOzo/0.jpg)](https://youtu.be/7weK8UPLOzo)
 
+![](https://github.com/enunezs/DiegeticGazeControl/blob/update-readme/doc/images/IMG_7019.JPG)
+
 To **connect to the glasses and start** the gaze input to joystick output, first modify the `config.yaml` file in the `pupil_neon_pkg` package to match your glasses' IP address at `src/pupil_neon_pkg/config/config.yaml`.
 
 Then run the following command:
