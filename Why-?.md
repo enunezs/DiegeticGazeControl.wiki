@@ -1,5 +1,3 @@
-# Why ?
-
 Our goal is to empower people with disabilities to interact with the world without constraining them to a screen.
 
 - Compared to other approaches, gaze is always kept on the robot. This makes it easier, more intuitive and safer.
